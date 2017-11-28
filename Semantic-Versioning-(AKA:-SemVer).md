@@ -23,4 +23,7 @@ TODO: Describe or link to SLC practices that employ SemVer.
 # Tooling
 TODO: Link to tools that employ SemVer.
 
+# Related Standards
+This section is for adding links to other standards regarding versioning semantics and information exchange.
+
 
