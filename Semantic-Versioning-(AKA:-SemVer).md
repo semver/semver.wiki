@@ -12,6 +12,6 @@ TODO: Expand upon the spec, what does it mean, what doesn't it mean.
 TODO: Describe or link to SLC practices that employ SemVer.
 
 # Tooling
-TODO: Link to to tools that employ SemVer.
+TODO: Link to tools that employ SemVer.
 
 
