@@ -32,5 +32,5 @@ TODO: Link to tools that employ SemVer.
 # Related Standards
 This section is for adding links to other standards regarding versioning semantics and best practices. We ask only that you show us the same courtesy and link back from your page(s) to ours.
 
-* [https://github.com/bshanks/sdver](SdVer) is a versioning scheme much like SemVer except that the MINOR version is incremented for breaking changes, and the MAJOR version is free to indicate subjectively "big" changes. SdVer is under development and feedback is welcome.
+* [SdVer](https://github.com/bshanks/sdver) is a versioning scheme much like SemVer except that the MINOR version is incremented for breaking changes, and the MAJOR version is free to indicate subjectively "big" changes. SdVer is under development and feedback is welcome.
 
