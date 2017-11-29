@@ -4,7 +4,7 @@ Semantic Versioning is a conceptual software versioning scheme which defines con
 
 A number of software packages have made a commitment to apply the concepts of Semantic Versioning, or help to enforce its rules. For example: [npm](https://en.wikipedia.org/wiki/Npm_(software)), and other package managers often help manage software dependencies using these rules.
 
-Not all software versioning applies these semantics, which can lead to confusion. [Semantic Versioning 2.0](https://semver.org/spec/v2.0.0.html), the current specification, was originally written by Tom Preston-Werner, and is a community based effort hosted at https://github.com/semver/semver.
+Not all software versioning applies these semantics, which can lead to confusion. [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html), the current specification, was originally written by Tom Preston-Werner, and is a community based effort hosted at https://github.com/semver/semver.
 
 # Scope
 TODO: What's fair game and what isn't?
